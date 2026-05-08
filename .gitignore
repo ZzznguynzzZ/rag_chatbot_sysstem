@@ -1,0 +1,32 @@
+# Environment variables (QUAN TRỌNG - tránh leak API key)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model cache
+.cache/
+models/
+
+# FAISS index (nếu đã save)
+rag_index/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
